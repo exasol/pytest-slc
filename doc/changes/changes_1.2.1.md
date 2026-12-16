@@ -2,7 +2,11 @@
 
 ## Summary
 
-This release switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
+This release raises the minimum supported Python version from 3.11 to 3.11.5
+to receive patch releases of `soupsieve` that are not available for lower
+version of Python.
+
+The release also switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
 
 ## Security Issues
 
