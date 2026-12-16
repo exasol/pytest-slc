@@ -2,7 +2,7 @@
 
 ## Summary
 
-This release raises the minimum supported Python version from 3.11 to 3.11.5
+This release raises the minimum supported Python version from 3.10 to 3.11.5
 to receive patch releases of `soupsieve` that are not available for lower
 version of Python.
 
