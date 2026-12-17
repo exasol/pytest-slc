@@ -18,7 +18,7 @@ dependencies = [
     "pytest-exasol-extension>=1.1.0, <2",
     "exasol-python-extension-common[slc-tool] (>=1.0.0, <2)",
     "exasol-saas-api>=2.10.0,<3",
-    "pyexasol (>=2.3.0,<3.0.0)",
+    "pyexasol (>=2.3.0,<5)",
 ]
 
 [project.entry-points.pytest11]
