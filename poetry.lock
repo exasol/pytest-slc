@@ -1473,14 +1473,14 @@ tabulate = ">=0.9.0,<1"
 
 [[package]]
 name = "exasol-script-languages-package-management"
-version = "2.0.0"
+version = "2.1.0"
 description = "This project provides a unified way of installing different packages from sources like conda, apt and PyPi"
 optional = false
-python-versions = "<3.15,>=3.11"
+python-versions = "<3.15,>=3.11.5"
 groups = ["main"]
 files = [
-    {file = "exasol_script_languages_package_management-2.0.0-py3-none-any.whl", hash = "sha256:657b4d561799bce7e60a87b94b359890e85de46a96ad7b1f7c51d6a4b34b58fa"},
-    {file = "exasol_script_languages_package_management-2.0.0.tar.gz", hash = "sha256:ecf67c64a1a4782120646e25616d3b0682ea7a63cbfe3631d6416a9e5048a3fc"},
+    {file = "exasol_script_languages_package_management-2.1.0-py3-none-any.whl", hash = "sha256:0fb43d55c3d9094db08dd8c2622f44d197c7334c7fe64abfa62977298165222e"},
+    {file = "exasol_script_languages_package_management-2.1.0.tar.gz", hash = "sha256:4145107b21097581a7b0389cf7740576589e20e6213c3dd6b84b02c901522437"},
 ]
 
 [package.dependencies]
@@ -1489,6 +1489,22 @@ jinja2 = ">=3.1.6,<4.0.0"
 pydantic = ">=2.13.3,<3.0.0"
 pyyaml = ">=6.0.3,<7.0.0"
 types-pyyaml = ">=6.0.12.20260408,<7.0.0.0"
+
+[[package]]
+name = "exasol-telemetry-client"
+version = "0.2.1"
+description = ""
+optional = false
+python-versions = "<4.0,>=3.10"
+groups = ["main"]
+files = [
+    {file = "exasol_telemetry_client-0.2.1-py3-none-any.whl", hash = "sha256:ea7b36ce2313ec7143716134ef96861626e26f92f82f884bddf38db4ee2ab2ed"},
+    {file = "exasol_telemetry_client-0.2.1.tar.gz", hash = "sha256:3c690658e49307c981018f3d0e5dc23de70acc93386e7fa12663875e914ac465"},
+]
+
+[package.dependencies]
+requests = ">=2.33.0,<3"
+urllib3 = ">=2.6.3,<3"
 
 [[package]]
 name = "exasol-toolbox"
@@ -1577,14 +1593,14 @@ devel = ["colorama", "json-spec", "jsonschema", "pylint", "pytest", "pytest-benc
 
 [[package]]
 name = "filelock"
-version = "4.6.1"
+version = "4.6.2"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "filelock-4.6.1-py3-none-any.whl", hash = "sha256:0f1ee9110f1af1516e3261b747b6b0e37329f441130399837c305e1d1344a091"},
-    {file = "filelock-4.6.1.tar.gz", hash = "sha256:b72b07931ad7e6033dd8c056d539727a97ada691de0b78cdc4c6cdc917fcc5c0"},
+    {file = "filelock-4.6.2-py3-none-any.whl", hash = "sha256:115d34506566898db8d5ff1e2a09a7a5714442ba3e85c9865bd8fa77d7ce3a05"},
+    {file = "filelock-4.6.2.tar.gz", hash = "sha256:0b1f2853ba8e2497316a5c8df19f02c2d658d3c4374a24206a5c8a0b071f874a"},
 ]
 
 [[package]]
@@ -3642,14 +3658,14 @@ testing = ["aboutcode-toolkit (>=6.0.0)", "black", "pytest (>=6,!=7.0.0)", "pyte
 
 [[package]]
 name = "platformdirs"
-version = "4.15.1"
+version = "4.16.0"
 description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "platformdirs-4.15.1-py3-none-any.whl", hash = "sha256:0240841bd188c9faa801d410c660650f3996f9e88c630ac94a3e7d9649f0b630"},
-    {file = "platformdirs-4.15.1.tar.gz", hash = "sha256:37a065fca59e22cfaa8774a1782e1583323c7675f6c2561f69a015d6669f6251"},
+    {file = "platformdirs-4.16.0-py3-none-any.whl", hash = "sha256:b1e850499b77dd0c1d949a34c72f54efa964c59e66eb94bcc9ea05ceeb33dc18"},
+    {file = "platformdirs-4.16.0.tar.gz", hash = "sha256:95b650a05a7ff99a7b1dc618e19ae3fd4711431d0bd42fef3ece7d4014b6a2ef"},
 ]
 
 [[package]]
@@ -3948,18 +3964,19 @@ types = ["mypy"]
 
 [[package]]
 name = "pyexasol"
-version = "2.4.1"
+version = "4.1.0"
 description = "Exasol python driver with extra features"
 optional = false
-python-versions = "<3.15,>=3.10"
+python-versions = "<3.15,>=3.11"
 groups = ["main"]
 files = [
-    {file = "pyexasol-2.4.1-py3-none-any.whl", hash = "sha256:a2ddb92ddeb57fa1da36c4fc985b780148a79ce667910c9ae344af5b8caae72f"},
-    {file = "pyexasol-2.4.1.tar.gz", hash = "sha256:c0a8799443873f996a8d945dfa129c8d0cc0b9c0b865500b268dff1345218514"},
+    {file = "pyexasol-4.1.0-py3-none-any.whl", hash = "sha256:e9421eb7d24a927c82430ee3b984ca3b2330a7e6bc4b9c03c94c67780af9f219"},
+    {file = "pyexasol-4.1.0.tar.gz", hash = "sha256:e0d4c0b0f30f161f93d38cefd3fff569e062add76f949a064c081addbcabe21e"},
 ]
 
 [package.dependencies]
 cryptography = ">=45.0.7"
+exasol-telemetry-client = ">=0.2.1,<0.3.0"
 packaging = ">=24.1.0"
 pydantic = ">=2.13.4,<3.0.0"
 websocket-client = ">=1.0.1,<=1.9.0"
@@ -4092,19 +4109,16 @@ diagrams = ["jinja2", "railroad-diagrams"]
 
 [[package]]
 name = "pyreadline3"
-version = "3.5.6"
+version = "3.5.7"
 description = "A python implementation of GNU readline."
 optional = false
 python-versions = ">=3.8"
 groups = ["main"]
 markers = "sys_platform == \"win32\""
 files = [
-    {file = "pyreadline3-3.5.6-py3-none-any.whl", hash = "sha256:8449b734232e42a5dcd74048e39b60db2839a4c38cf3ae2bf7707d58b5389c0d"},
-    {file = "pyreadline3-3.5.6.tar.gz", hash = "sha256:61e53218b99656091ddb077df9e71f25850e72e030b6183b39c9b7e6e4f4a9bf"},
+    {file = "pyreadline3-3.5.7-py3-none-any.whl", hash = "sha256:1ec6ded82deaa0074edec2c33bf8f6a3c72eed0be450cb7046354c01a189bccb"},
+    {file = "pyreadline3-3.5.7.tar.gz", hash = "sha256:952b364997b4c127d867c3027a2c98130e3939c4b9ed9e2c640744d5f0427d7b"},
 ]
-
-[package.extras]
-dev = ["build", "flake8", "mypy", "pytest", "twine"]
 
 [[package]]
 name = "pysonar"
@@ -4167,20 +4181,20 @@ pyyaml = ">=6.0.3,<7.0.0"
 
 [[package]]
 name = "pytest-exasol-extension"
-version = "1.1.0"
+version = "1.2.0"
 description = ""
 optional = false
-python-versions = "<3.15,>=3.10"
+python-versions = "<3.15,>=3.11.5"
 groups = ["main"]
 files = [
-    {file = "pytest_exasol_extension-1.1.0-py3-none-any.whl", hash = "sha256:60fa8a432b9bd2306395b6c1d1255ae47e165d71eb8d03bbc4f3dc3fd091de05"},
-    {file = "pytest_exasol_extension-1.1.0.tar.gz", hash = "sha256:6f8eaf8df7841629c410869b6b7cd5c44e06438bcdba75563b3fbd820662779b"},
+    {file = "pytest_exasol_extension-1.2.0-py3-none-any.whl", hash = "sha256:c67673981486a507505c97aa1c11ea4c3235e3446ff0ac3efdcd813492c10ca0"},
+    {file = "pytest_exasol_extension-1.2.0.tar.gz", hash = "sha256:b0acc681b34d817eee6e98ba96f42a98ac3595f7e6ece583e0ae116bc40004c9"},
 ]
 
 [package.dependencies]
 exasol-python-extension-common = ">=1,<2"
 exasol-saas-api = ">=2.3,<3"
-pyexasol = ">=1.0.0,<3"
+pyexasol = ">=1.0.0,<5"
 pytest = ">=7,<10"
 pytest-exasol-backend = ">=1.1,<2"
 
@@ -5917,14 +5931,14 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
 [[package]]
 name = "virtualenv"
-version = "21.18.1"
+version = "21.19.0"
 description = "Virtual Python Environment builder"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "virtualenv-21.18.1-py3-none-any.whl", hash = "sha256:db604e21fd6dcdac97f0da4eb01b884f06d3845734cfbda90dbe2d59ad410cf7"},
-    {file = "virtualenv-21.18.1.tar.gz", hash = "sha256:a7bd065c3ac0c1d22f541065acfe4eb9ca047adac454d2585e8db0a77d4ce116"},
+    {file = "virtualenv-21.19.0-py3-none-any.whl", hash = "sha256:184ab6a8b4653ad148ab9bedab2c8b5c79c83736b3a7ece1d5c629780cccbb5b"},
+    {file = "virtualenv-21.19.0.tar.gz", hash = "sha256:123b198e16bd4700b02c01513d1c3c4e97fb0efb19cdb76c434bb1a3585e9d05"},
 ]
 
 [package.dependencies]
